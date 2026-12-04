@@ -1,0 +1,25 @@
+# +.msftconnecttest.com
+# +.msftncsi.com
+# time.*.com
+# +.market.xiaomi.com
+# 新增B站相关（强烈推荐）
++.hdslb.com
++.bilibili.com
+app.bilibili.com
++.bilivideo.com
++.biliapi.net       # 部分第三方API中转
++.acgvideo.com      # 旧版CDN仍有使用
+# 新增群晖相关
++.synology.cn
++.synology.com
++.quickconnect.to
+# 新增自己服务器相关
++.zhizhi.uno
+# 新增抖音相关
++.douyin.com
++.douyinvod.com
++.douyinpic.com
++.snssdk.com
++.bytedance.com
++.byteimg.com
++.pstatp.com
