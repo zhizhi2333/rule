@@ -1,25 +1,25 @@
-# +.msftconnecttest.com
-# +.msftncsi.com
-# time.*.com
-# +.market.xiaomi.com
-# 新增B站相关（强烈推荐）
-+.hdslb.com
-+.bilibili.com
-app.bilibili.com
-+.bilivideo.com
-+.biliapi.net       # 部分第三方API中转
-+.acgvideo.com      # 旧版CDN仍有使用
-# 新增群晖相关
-+.synology.cn
-+.synology.com
-+.quickconnect.to
-# 新增自己服务器相关
-+.zhizhi.uno
-# 新增抖音相关
-+.douyin.com
-+.douyinvod.com
-+.douyinpic.com
-+.snssdk.com
-+.bytedance.com
-+.byteimg.com
-+.pstatp.com
+#DOMAIN-SUFFIX,msftconnecttest.com
+#DOMAIN-SUFFIX,msftncsi.com
+#DOMAIN-WILDCARD,time.*.com
+#DOMAIN-SUFFIX,market.xiaomi.com
+#新增B站相关（强烈推荐）
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN,app.bilibili.com
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,acgvideo.com
+#新增群晖相关
+DOMAIN-SUFFIX,synology.cn
+DOMAIN-SUFFIX,synology.com
+DOMAIN-SUFFIX,quickconnect.to
+#新增自己服务器相关
+DOMAIN-SUFFIX,zhizhi.uno
+#新增抖音相关
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,pstatp.com
